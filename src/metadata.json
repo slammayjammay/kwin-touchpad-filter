@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Category": "Tools",
+        "Description": "Swallows touchpad swipes with three or more fingers so KWin's built-in gestures (desktop switching, Overview, Desktop Grid) don't run. Tools that read the touchpad directly, such as libinput-gestures, are unaffected.",
+        "EnabledByDefault": true,
+        "License": "GPL",
+        "Name": "Touchpad Filter"
+    }
+}
